@@ -1,0 +1,16 @@
+
+.root {
+    -fx-font-family: "System";
+}
+
+.button {
+    -fx-cursor: hand;
+}
+
+.text-field {
+    -fx-prompt-text-fill: #7A8FA3;
+}
+
+#lblMensaje {
+    -fx-font-weight: bold;
+}
